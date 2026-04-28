@@ -1,0 +1,38 @@
+# VoidMarket Configuration
+# Time in minutes between price fluctuations
+update-interval: 30
+
+# Market Items
+# format:
+#   material:
+#     base-price: <price>
+#     min-price: <min>
+#     max-price: <max>
+#     volatility: <0.0 to 1.0> (how much the price changes)
+items:
+  DIAMOND:
+    base-price: 500.0
+    min-price: 200.0
+    max-price: 1000.0
+    volatility: 0.1
+  GOLD_INGOT:
+    base-price: 100.0
+    min-price: 50.0
+    max-price: 300.0
+    volatility: 0.05
+  IRON_INGOT:
+    base-price: 50.0
+    min-price: 20.0
+    max-price: 150.0
+    volatility: 0.05
+  EMERALD:
+    base-price: 800.0
+    min-price: 400.0
+    max-price: 2000.0
+    volatility: 0.15
+
+messages:
+  prefix: "<dark_gray>[<purple>VoidMarket</purple>]</dark_gray> "
+  no-permission: "<red>You do not have permission to use this command.</red>"
+  market-open: "<gray>Opening the <purple>Void Market</purple>...</gray>"
+  price-update: "<purple>The Void Market prices have shifted!</purple>"

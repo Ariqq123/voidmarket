@@ -1,0 +1,20 @@
+name: VoidMarket
+version: 1.1.0
+main: com.azreyzaako.voidmarket.VoidMarket
+api-version: 1.16
+depend: [Vault]
+softdepend: [PlaceholderAPI, FancyNpcs]
+author: azreyzaako
+description: A dynamic black market with fluctuating prices.
+commands:
+  voidmarket:
+    description: Open the Void Market menu or manage the Void Merchant.
+    usage: /voidmarket [reload|update|spawnnpc|removenpcs]
+    aliases: [vm, market]
+permissions:
+  voidmarket.use:
+    description: Allows usage of the Void Market.
+    default: true
+  voidmarket.admin:
+    description: Allows administrative control over the Void Market.
+    default: op
